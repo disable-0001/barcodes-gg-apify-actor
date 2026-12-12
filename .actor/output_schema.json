@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Sneaker resale prices",
+  "properties": {
+    "prices": {
+      "type": "string",
+      "title": "Prices per size",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
