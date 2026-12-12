@@ -27,12 +27,14 @@
       "title": "Marketplaces",
       "type": "string",
       "enum": ["all", "stockx", "alias"],
+      "editor": "select",
       "default": "all",
       "description": "Marketplaces to return."
     },
     "currency": {
       "title": "StockX currency",
       "type": "string",
+      "editor": "textfield",
       "default": "EUR",
       "description": "Currency of StockX prices, for example EUR, GBP or USD. Alias prices are in USD."
     }
