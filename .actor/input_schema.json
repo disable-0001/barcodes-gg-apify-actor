@@ -1,0 +1,40 @@
+{
+  "title": "Sneaker resale price input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "apiToken": {
+      "title": "barcodes.gg API token",
+      "type": "string",
+      "description": "Token with the 'prices' ability, from https://barcodes.gg (free 7-day trial: 100 calls, no payment method).",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "styleCodes": {
+      "title": "Style codes",
+      "type": "array",
+      "description": "Style codes (SKU), for example DD1391-100. One API call for each code.",
+      "editor": "stringList",
+      "prefill": ["DD1391-100"]
+    },
+    "barcodes": {
+      "title": "Barcodes",
+      "type": "array",
+      "description": "UPC, EAN or GTIN of one size. One API call for each barcode.",
+      "editor": "stringList"
+    },
+    "sites": {
+      "title": "Marketplaces",
+      "type": "string",
+      "enum": ["all", "stockx", "alias"],
+      "default": "all",
+      "description": "Marketplaces to return."
+    },
+    "currency": {
+      "title": "StockX currency",
+      "type": "string",
+      "default": "EUR",
+      "description": "Currency of StockX prices, for example EUR, GBP or USD. Alias prices are in USD."
+    }
+  }
+}

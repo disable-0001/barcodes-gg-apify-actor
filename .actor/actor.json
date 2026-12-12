@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "name": "sneaker-resale-price-api",
+  "title": "Sneaker Resale Price API (StockX, Alias)",
+  "description": "Get StockX and Alias (GOAT) resale prices per size by style code or barcode, through the barcodes.gg price API.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Prices per size",
+          "transformation": { "fields": ["query", "styleCode", "site", "market", "region", "consign", "currency", "size", "us", "eu", "uk", "price", "ask", "bid", "lastSale", "sales", "asOf"] },
+          "display": { "component": "table" }
+        }
+      }
+    }
+  },
+  "dockerfile": "../Dockerfile"
+}
